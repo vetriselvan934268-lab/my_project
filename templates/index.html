@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070a13">
+  <meta name="description" content="Discover and claim thoughtfully built digital projects at NEXORA HUB, powered by NEXORA.">
+  <title>NEXORA HUB — Build what’s next</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="NEXORA HUB home" data-home>
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 42 42" fill="none"><path d="M8 32V10h5l16 16V10h5v22h-5L13 16v16H8Z" fill="currentColor"/><path d="M21 3.5 38.5 21 21 38.5 3.5 21 21 3.5Z" stroke="url(#mark)" stroke-width="1.5"/><defs><linearGradient id="mark" x1="4" y1="4" x2="38" y2="38"><stop stop-color="#55D9FF"/><stop offset="1" stop-color="#A178FF"/></linearGradient></defs></svg>
+      </span>
+      <span class="brand-wordmark">NEXORA<span>HUB</span><small>POWERED BY NEXORA</small></span>
+    </a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a href="#projects" data-nav="projects">Explore</a>
+      <a href="#about" data-nav="about">About</a>
+      <button class="nav-login" id="nav-login">Owner login <span aria-hidden="true">↗</span></button>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="projects">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> A CURATED DIGITAL MARKETPLACE</div>
+        <h1>Ideas made real.<br><span>Ready for what’s next.</span></h1>
+        <p class="hero-lede">Discover distinctive digital projects, thoughtfully built and ready for your next big move.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalog">Explore projects <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="#about">Meet NEXORA <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>Independent thinking. Exceptional execution.</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-core">
+          <div class="core-ring"></div>
+          <svg viewBox="0 0 120 120" fill="none"><path d="M31 83V37h11l36 35V37h11v46H78L42 48v35H31Z" fill="url(#n)"/><defs><linearGradient id="n" x1="31" y1="37" x2="90" y2="84"><stop stop-color="#74E5FF"/><stop offset="1" stop-color="#A580FF"/></linearGradient></defs></svg>
+        </div>
+        <span class="art-label label-top">CREATIVE TECHNOLOGY <i></i></span>
+        <span class="art-label label-bottom"><i></i> BUILT FOR THE FUTURE</span>
+        <span class="art-coord">12°58' N&nbsp; 77°35' E</span>
+      </div>
+      <div class="hero-meta"><span>01 — EXPLORE</span><span>SCROLL TO DISCOVER <b>↓</b></span></div>
+    </section>
+
+    <section class="catalog section-wrap" id="catalog">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE COLLECTION <span class="eyebrow-rule"></span></div><h2>Projects with <span>purpose.</span></h2></div>
+        <p>Find your next starting point. Every project is ready to make its mark.</p>
+      </div>
+      <div class="catalog-toolbar">
+        <div class="catalog-count" id="catalog-count">Loading collection<span class="loading-dots">...</span></div>
+        <div class="filter-label">HANDPICKED, ALWAYS</div>
+      </div>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-symbol">N<span>+</span></div>
+        <h3>The next big thing starts here.</h3>
+        <p>Our collection is being curated. Check back soon for something exceptional.</p>
+      </div>
+    </section>
+
+    <section class="manifesto section-wrap" id="about">
+      <div class="manifesto-visual"><div class="manifesto-orbit"></div><div class="manifesto-word">N<span>.</span></div><span class="manifesto-index">NEXORA / DIGITAL STUDIO</span></div>
+      <div class="manifesto-copy">
+        <div class="eyebrow">A LITTLE ABOUT US <span class="eyebrow-rule"></span></div>
+        <h2>We believe the<br>future is <span>built,</span><br>not found.</h2>
+        <p>NEXORA is an independent technology studio creating useful, considered digital experiences. NEXORA HUB brings those ideas together—so your next chapter can start today.</p>
+        <div class="founder"><span class="founder-avatar">BV</span><span><b>B. Vetriselvan</b><small>FOUNDER · B.TECH</small></span></div>
+      </div>
+    </section>
+
+    <section class="owner-cta section-wrap">
+      <div><div class="eyebrow">HAVE SOMETHING TO SHARE?</div><h2>Good work deserves<br><span>the right home.</span></h2></div>
+      <button class="button button-outline" id="cta-login">Access owner studio <span aria-hidden="true">↗</span></button>
+      <div class="cta-glow" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#" data-home><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><path d="M8 32V10h5l16 16V10h5v22h-5L13 16v16H8Z" fill="currentColor"/></svg></span><span class="brand-wordmark">NEXORA<span>HUB</span><small>POWERED BY NEXORA</small></span></a>
+    <span>© <span id="year"></span> NEXORA. Built for what’s next.</span>
+    <a href="#about">FOUNDED BY B. VETRISELVAN · B.TECH</a>
+  </footer>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" id="login-modal" role="dialog" aria-modal="true" aria-labelledby="login-title" hidden>
+      <button class="modal-close" data-close aria-label="Close dialog">×</button>
+      <div class="modal-kicker"><span class="status-dot"></span> OWNER STUDIO</div>
+      <div class="modal-logo">N<span>.</span></div>
+      <h2 id="login-title">Welcome back.</h2>
+      <p class="modal-subtitle">Sign in to shape what comes next.</p>
+      <form id="login-form">
+        <label for="owner-email">Email address</label><input id="owner-email" name="email" type="email" autocomplete="username" placeholder="you@nexora.in" required maxlength="254">
+        <label for="owner-password">Password</label><input id="owner-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+        <p class="form-error" id="login-error" role="alert"></p>
+        <button class="button button-primary button-full" type="submit">Enter owner studio <span aria-hidden="true">→</span></button>
+      </form>
+      <div class="secure-note"><span>◇</span> Secure owner access · Encrypted session</div>
+    </section>
+
+    <section class="modal project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-title" hidden>
+      <button class="modal-close" data-close aria-label="Close dialog">×</button>
+      <div id="project-modal-content"></div>
+    </section>
+
+    <section class="modal checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+      <button class="modal-close" data-close aria-label="Close dialog">×</button>
+      <div id="checkout-content"></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <section class="admin-shell" id="admin-shell" hidden>
+    <aside class="admin-sidebar">
+      <a class="brand admin-brand" href="#" data-admin-home><span class="brand-mark"><svg viewBox="0 0 42 42" fill="none"><path d="M8 32V10h5l16 16V10h5v22h-5L13 16v16H8Z" fill="currentColor"/></svg></span><span class="brand-wordmark">NEXORA<span>HUB</span><small>OWNER STUDIO</small></span></a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="admin-nav" aria-label="Owner dashboard">
+        <button class="admin-nav-item active" data-panel="overview"><span>◫</span> Overview</button>
+        <button class="admin-nav-item" data-panel="add-project"><span>＋</span> Add a project</button>
+        <button class="admin-nav-item" data-panel="manage-projects"><span>▤</span> Manage projects</button>
+        <div class="sidebar-label sidebar-label-spaced">OPERATIONS</div>
+        <button class="admin-nav-item" data-panel="notifications"><span>◉</span> Notifications</button>
+        <button class="admin-nav-item" data-panel="payments"><span>↗</span> Payment records</button>
+        <button class="admin-nav-item" data-panel="customers"><span>◎</span> Customers</button>
+        <div class="sidebar-label sidebar-label-spaced">PREFERENCES</div>
+        <button class="admin-nav-item" data-panel="settings"><span>⚙</span> Settings</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="owner-profile"><span class="founder-avatar">BV</span><span><b>B. Vetriselvan</b><small>OWNER · B.TECH</small></span><button id="logout-button" aria-label="Log out">↗</button></div><div class="powered-mini">POWERED BY <b>NEXORA</b></div></div>
+    </aside>
+    <div class="admin-main">
+      <header class="admin-topbar"><div><span class="admin-overline">NEXORA HUB <span>/</span> <b id="admin-breadcrumb">OVERVIEW</b></span><h1 id="admin-greeting">Good day, Vetriselvan<span>.</span></h1></div><div class="admin-top-actions"><a class="view-site" href="#" id="view-site">↗ <span>View marketplace</span></a><span class="admin-date" id="admin-date"></span></div></header>
+      <div class="admin-content">
+        <section class="admin-panel active" id="panel-overview">
+          <div class="dashboard-intro"><div><div class="eyebrow">YOUR STUDIO AT A GLANCE</div><h2>Momentum looks good.</h2><p>Here’s what’s happening across your marketplace.</p></div><button class="button button-primary" data-go="add-project">＋ Add a project</button></div>
+          <div class="stat-grid"><article class="stat-card"><span>LIVE PROJECTS</span><strong id="stat-projects">—</strong><small>Available to explore</small><i class="stat-icon">◫</i></article><article class="stat-card"><span>TOTAL ORDERS</span><strong id="stat-orders">—</strong><small>Across all projects</small><i class="stat-icon">↗</i></article><article class="stat-card"><span>VERIFIED SALES</span><strong id="stat-paid">—</strong><small>Payments confirmed</small><i class="stat-icon">✓</i></article><article class="stat-card"><span>REVENUE</span><strong id="stat-revenue">₹0</strong><small>Verified payments only</small><i class="stat-icon">₹</i></article></div>
+          <div class="dashboard-section"><div class="table-heading"><div><h3>Recent activity</h3><p>Your latest orders at a glance.</p></div><button class="text-button" data-go="payments">View all <span>→</span></button></div><div class="table-wrap"><table><thead><tr><th>ORDER</th><th>PROJECT</th><th>CUSTOMER</th><th>AMOUNT</th><th>STATUS</th></tr></thead><tbody id="recent-orders"></tbody></table><div class="table-empty" id="recent-empty" hidden>No orders yet. Your first one is just around the corner.</div></div></div>
+        </section>
+
+        <section class="admin-panel" id="panel-add-project">
+          <div class="page-title"><div class="eyebrow">YOUR NEXT RELEASE</div><h2>Put something <span>out there.</span></h2><p>Every great project starts with a little momentum. Fill in the details to publish yours.</p></div>
+          <form id="project-form" class="project-form">
+            <input type="hidden" name="project_id">
+            <div class="form-section-title"><span>01</span><div><b>Project essentials</b><small>Give your project its identity.</small></div></div>
+            <div class="form-grid"><div class="field full"><label for="project-name">Project name <em>*</em></label><input id="project-name" name="name" required maxlength="100" placeholder="e.g. Studio North"></div><div class="field full"><label for="project-description">Description <em>*</em></label><textarea id="project-description" name="description" required maxlength="2000" rows="4" placeholder="What makes this project worth exploring?"></textarea><small class="field-hint">A clear, thoughtful description helps customers find the right fit.</small></div><div class="field"><label for="project-category">Category <em>*</em></label><select id="project-category" name="category" required><option value="" disabled selected>Select a category</option><option>Web application</option><option>Mobile application</option><option>Website</option><option>Design & creative</option><option>Developer tools</option><option>AI & automation</option><option>Other</option></select></div><div class="field"><label for="project-price">Price (INR) <em>*</em></label><div class="input-prefix"><span>₹</span><input id="project-price" name="price" type="number" min="0.01" max="10000000" step="0.01" required placeholder="0.00"></div></div></div>
+            <div class="form-section-title form-section-spaced"><span>02</span><div><b>Where to find it</b><small>Link your project and point people to you.</small></div></div>
+            <div class="form-grid"><div class="field full"><label for="project-url">Project website URL <em>*</em></label><input id="project-url" name="website_url" type="url" required placeholder="https://your-project.com"><small class="field-hint">Customers receive access to this HTTPS link after verified payment.</small></div><div class="field"><label for="project-image">Project image URL</label><input id="project-image" name="image_url" type="url" placeholder="https://your-image.jpg"></div><div class="field"><label for="project-contact">Contact email <em>*</em></label><input id="project-contact" name="contact_email" type="email" required maxlength="254" placeholder="hello@yourproject.com"></div></div>
+            <div class="form-actions"><span>Changes are saved to your project marketplace.</span><button class="button button-primary" type="submit" id="publish-button">Publish project <span>→</span></button></div>
+            <p class="form-error" id="project-error" role="alert"></p>
+          </form>
+        </section>
+
+        <section class="admin-panel" id="panel-manage-projects"><div class="page-title"><div class="eyebrow">THE COLLECTION</div><h2>Manage <span>projects.</span></h2><p>Keep your marketplace fresh and your projects up to date.</p></div><div id="admin-project-grid" class="admin-project-grid"></div><div class="table-empty" id="admin-project-empty" hidden>No projects published yet. Add your first project to get started.</div></section>
+        <section class="admin-panel" id="panel-notifications"><div class="page-title"><div class="eyebrow">STAY IN THE LOOP</div><h2>Notification <span>activity.</span></h2><p>Delivery attempts from your configured email and SMS providers appear here.</p></div><div class="notice-banner">Provider credentials are read from server environment variables and never shown here. Set up SMTP and Twilio in your deployment environment to send messages.</div><div class="activity-list" id="notification-list"></div><div class="table-empty" id="notification-empty" hidden>No notification activity yet.</div></section>
+        <section class="admin-panel" id="panel-payments"><div class="page-title"><div class="eyebrow">TRANSACTION LOG</div><h2>Payment <span>records.</span></h2><p>Only payments verified by the gateway or development simulator are marked as paid.</p></div><div class="table-wrap"><table><thead><tr><th>ORDER</th><th>PROJECT</th><th>CUSTOMER</th><th>AMOUNT</th><th>STATUS</th><th>DATE</th></tr></thead><tbody id="payments-table"></tbody></table><div class="table-empty" id="payments-empty" hidden>No payment records yet.</div></div></section>
+        <section class="admin-panel" id="panel-customers"><div class="page-title"><div class="eyebrow">PEOPLE FIRST</div><h2>Customer <span>details.</span></h2><p>Customers who have placed an order through your marketplace.</p></div><div class="customer-grid" id="customer-grid"></div><div class="table-empty" id="customer-empty" hidden>Customer details will appear when your first order arrives.</div></section>
+        <section class="admin-panel" id="panel-settings"><div class="page-title"><div class="eyebrow">YOUR STUDIO</div><h2>Workspace <span>settings.</span></h2><p>Configure your owner access, payments and notification providers using server environment variables.</p></div><div class="settings-grid"><article class="settings-card"><span class="settings-card-icon">⌘</span><div><h3>Owner access</h3><p>OWNER_EMAIL and OWNER_PASSWORD are read securely from the server environment. Credentials are never stored in the project database.</p><span class="config-pill">ENVIRONMENT CONFIGURED</span></div></article><article class="settings-card"><span class="settings-card-icon">◈</span><div><h3>Payment mode</h3><p id="payment-mode-info">Loading payment configuration…</p><span class="config-pill" id="payment-mode-pill">SERVER CONTROLLED</span></div></article><article class="settings-card"><span class="settings-card-icon">✉</span><div><h3>Notifications</h3><p>SMTP credentials and Twilio credentials are held by the server, not exposed to the browser. Review delivery attempts under Notifications.</p><span class="config-pill">SECRETS STAY SERVER-SIDE</span></div></article></div></section>
+      </div>
+    </div>
+  </section>
+
+  <div class="intro-screen" id="intro-screen" hidden>
+    <div class="intro-grid"></div><div class="intro-orbit"></div><div class="intro-content">
+      <div class="intro-mark"><svg viewBox="0 0 42 42" fill="none"><path d="M8 32V10h5l16 16V10h5v22h-5L13 16v16H8Z" fill="currentColor"/></svg></div>
+      <div class="intro-overline">WELCOME TO YOUR STUDIO</div><div class="intro-title">NEXORA <span>HUB</span></div><div class="intro-powered">POWERED BY NEXORA</div><div class="intro-founder">FOUNDED BY B. VETRISELVAN · B.TECH</div><div class="intro-progress"><i></i></div>
+    </div>
+    <span class="intro-coordinate">NEXORA / 01</span><span class="intro-coordinate intro-coordinate-right">INNOVATION, IN MOTION</span>
+  </div>
+</body>
+</html>
